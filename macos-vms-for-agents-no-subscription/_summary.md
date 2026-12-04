@@ -1,0 +1,5 @@
+Apple Silicon Macs can run macOS guest VMs at no cost, and two tools fit agent automation: Lume (MIT) and Tart (FSL, becoming Apache-2.0 after two years). Lume offers an unattended install from an IPSW, a local HTTP API, a built-in MCP server and VNC on every VM, and it pairs with the cua SDK for screenshots, clicks and typing. Tart has the most mature CLI, instant copy-on-write clones, `tart exec` for guest commands without SSH, and Orchard for spreading VMs across several Macs. Parallels is ruled out because its command-line interface needs a subscription tier, and Apple's licence caps running macOS VMs at two per Mac.
+
+- **Lume** ([trycua/cua](https://github.com/trycua/cua)): the quickest route to agents driving a macOS desktop.
+- **Tart** ([openai/tart](https://github.com/openai/tart)): the most battle-tested option for CI-style pipelines; free for all uses since its 2026 relicensing.
+- **Concurrency** is the real limit: plan for at most two agent VMs per Mac and add Macs to scale.
